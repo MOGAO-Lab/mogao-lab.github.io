@@ -3,7 +3,7 @@ layout: page
 permalink: /atlas/
 title: Tech Atlas
 description: A curated collection of resources for learning state-of-the-art techniques and models.
-nav: true
+nav: false
 nav_order: 6
 ---
 

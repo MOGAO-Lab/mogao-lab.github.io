@@ -1,32 +1,38 @@
-# VISTA
+# IADSL – Innovative AI and Data Science Lab
 
-**Visual Insights for Spatiotemporal Analytics**  
-[Visit the VISTA Website](https://iadsl.github.io/vista/)
+Welcome to the **IADSL** (**I**nnovative **A**I and **D**ata **S**cience **L**ab), a research group committed to advancing artificial intelligence and data science to solve real-world challenges. We are based at [Your Institution Name, e.g., Grand Valley State University].
 
-## Overview
+---
 
-VISTA is a research project focused on making complex spatiotemporal prediction models more interpretable. By combining interactive visualization tools with advanced data analysis techniques, VISTA aims to help users confidently explore and leverage AI predictions across various domains.
+## About Us
 
-## Why VISTA?
+IADSL is a hub for cutting-edge research and collaboration at the intersection of **AI**, **machine learning**, and **data-driven discovery**. Our work spans both theoretical foundations and applied methods, with a focus on creating solutions with societal impact.
 
-Spatiotemporal prediction models can be powerful yet challenging to interpret. VISTA addresses this gap by providing visual analytics and transparent insights into **why** and **how** models arrive at certain predictions. Our approach helps researchers, policymakers, and other stakeholders make more informed decisions.
+---
 
-## Key Features
+## Research Areas
 
-- **Interactive Visualizations**: Explore data and model outputs via dynamic, user-friendly interfaces.  
-- **Explainability**: Gain insights into the factors driving AI predictions.  
-- **Domain Versatility**: Adaptable to fields like criminology, healthcare, environmental studies, and more.
+- **Machine Learning & Deep Learning**  
+  Development of predictive models in domains such as healthcare, computer vision, and natural language processing.
 
-## Project Highlights
+- **Spatio-Temporal Analysis**  
+  Modeling and analyzing data that vary across both space and time, with applications in environmental monitoring, transportation, and more.
 
-1. **Feature Exploration**: Employ techniques like sensitivity analysis and activation maximization to identify crucial predictors.  
-2. **End-User Empowerment**: Focus on usability for domain experts with minimal technical backgrounds.  
-3. **Multi-Domain Impact**: Provide solutions for real-world challenges in crime analysis, healthcare, urban planning, and beyond.
+- **Causal Inference & Feature Selection**  
+  Understanding cause-effect relationships and selecting meaningful features for robust modeling and decision-making.
 
-## License
+- **Time Series Forecasting**  
+  Designing accurate and interpretable models to forecast temporal trends in diverse application areas.
 
-[MIT License](https://opensource.org/licenses/MIT).
+---
 
-## Contact
+## 📫 Contact
 
-For more information or collaboration inquiries, visit the [VISTA Website](https://iadsl.github.io/vista/) or reach out to the project leads through the site’s contact information.
+To learn more about our work or explore potential collaborations, visit our lab website:  
+🌐 [https://iadsl.github.io/](https://iadsl.github.io/)
+---
+
+## 📄 License
+
+This repository is provided under the [MIT License](LICENSE).
+

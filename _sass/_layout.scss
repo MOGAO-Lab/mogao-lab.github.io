@@ -51,3 +51,40 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+
+.header-background {
+  position: relative;
+  height: 15em; /* Adjust height to 20em */
+  overflow: hidden; /* Hide the overflow */
+}
+
+.header-background .img {
+  background-image: url("../img/mogao.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  position: absolute;
+  top: 2em; /* Move the image up by half of the height difference */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 15em; /* The original height of the image container */
+}
+
+.header-background .text {
+  margin-top: 1em;
+  text-align: right;
+  margin-right: 1em;
+  color: yellow !important;
+  font-weight: bold;
+  position: relative; /* Make sure it stays on top of the image */
+}
+
+.header-background .text h2 {
+  font-weight: bold;
+}
+
+.header-background .text * {
+  color: yellow !important;
+}
