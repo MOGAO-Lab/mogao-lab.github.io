@@ -41,23 +41,22 @@ nav_order: 4
 ## 🧠 Surveys and Review Papers
 
 - A comprehensive survey on time series forecasting using deep learning:  
-  Lim, B., Zohren, S., & Roberts, S. (2021). *Time-series forecasting with deep learning: A survey*.  
+  Lim, B., Zohren, S., & Roberts, S. (2021). _Time-series forecasting with deep learning: A survey_.  
   [https://arxiv.org/abs/2104.13478](https://arxiv.org/abs/2104.13478)
 
 - A review of classical and statistical approaches in time series forecasting:  
-  Hyndman, R. J., & Athanasopoulos, G. (2018). *Forecasting: Principles and Practice*.  
+  Hyndman, R. J., & Athanasopoulos, G. (2018). _Forecasting: Principles and Practice_.  
   [https://otexts.com/fpp3/](https://otexts.com/fpp3/)
 
 ---
 
 ## code
+
 - PyTorch
   - [Phil Wang](https://github.com/lucidrains)
   - [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations)
 
 Feel free to contribute more links or suggest additions!
-
-
 
 23-03-01|[ViTST](https://arxiv.org/abs/2303.12799)| ![Irregular_time_series](https://img.shields.io/badge/-Irregular-orange) | NIPS 2023 | Time Series as Images: Vision Transformer for Irregularly Sampled Time Series |[ViTST](https://github.com/Leezekun/ViTST)
 

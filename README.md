@@ -30,9 +30,9 @@ IADSL is a hub for cutting-edge research and collaboration at the intersection o
 
 To learn more about our work or explore potential collaborations, visit our lab website:  
 🌐 [https://iadsl.github.io/](https://iadsl.github.io/)
+
 ---
 
 ## 📄 License
 
 This repository is provided under the [MIT License](LICENSE).
-

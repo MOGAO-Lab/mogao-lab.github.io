@@ -13,9 +13,11 @@ profiles:
     image_circular: false
     more_info: >
 
+
   - align: left
     image: profiles/nishan-khanal.jpg
     content: about_nishan-khanal.md
     image_circular: false
     more_info: >
+
 ---

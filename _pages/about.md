@@ -12,6 +12,7 @@ news: true
 selected_papers: true
 social: false
 ---
+
 The MOGAO Lab is an interdisciplinary research lab focusing on artificial intelligence, data mining, and machine learning, with a particular emphasis on spatio-temporal data mining, spatio-temporal AI, and scientific machine learning. Our research aims to develop principled, reliable, and generalizable AI methods for understanding complex systems, discovering scientific knowledge, and addressing real-world challenges.
 
 ## **Research Directions**
