@@ -97,4 +97,3 @@ Last updated: 2026-05-14
 - `../visionx/_pages/about.md`
 - `../visionx/_pages/data.md`
 - `./_pages/about.md`
-
